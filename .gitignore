@@ -1,8 +1,5 @@
-# إضافة جميع التغييرات
-git add .
-
-# عمل commit
-git commit -m "حفظ التغييرات الجديدة قبل رفع المشروع"
-
-# ثم حاول رفع المشروع مرة أخرى
-git push -u origin main
+node_modules/
+*.db
+*.tsbuildinfo
+.replit
+.agents/
