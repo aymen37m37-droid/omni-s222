@@ -1,0 +1,3 @@
+- [SQLite driver choice](sqlite-driver.md) — uses @libsql/client (not better-sqlite3) because better-sqlite3 requires Python/node-gyp to compile which isn't available on this Replit env
+- [libsql esbuild externals](libsql-esbuild.md) — "libsql" must be external in build.mjs AND added as direct dep of api-server; "@libsql/client" should be bundled not externalized
+- [Database absolute path](db-path.md) — DATABASE_URL must be absolute file:///home/runner/workspace/restaurant.db; relative path causes server to create empty DB in its own cwd
